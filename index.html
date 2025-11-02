@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPS 842 Lab</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container" id="problem1">
+        <h2>Problem 1: User Information Form</h2>
+        <form id="userInfoForm">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Letters and spaces only">
+            </div>
+            <div>
+                <label for="address">Address:</label>
+                <input type="text" id="address" placeholder="123 Yonge St">
+            </div>
+            <div>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" placeholder="e.g (416) 555-5555">
+            </div>
+            <button type="button" id="submitBtn">Submit and Display</button>
+        </form>
+        <div id="errorMessages"></div>
+        <div id="outputDisplay"></div>
+    </div>
+
+    <div id="clock"></div>
+
+    <div class="container" id="problem3">
+        <h2>Problem 3: Clickable Image</h2>
+        <p>Click the image below to see the animation.</p>
+        <img src="rocket.png?text=Click+Me" 
+             alt="Clickable placeholder image" 
+             id="clickableImage">
+    </div>
+
+<div id="imageModal">
+    <div id="modalContent">
+        <svg id="svgContainer" viewBox="0 0 800 600">
+            <image id="enlargedImage" 
+                   href="ryerson.jpg?text=Enlarged+Image" 
+                   width="800" height="600"/>
+            
+            <path id="textCurve" d="M 200,350 Q 400,300 600,350" fill="none" />
+            
+            <text>
+                <textPath href="#textCurve" 
+                          startOffset="50%" 
+                          text-anchor="middle"
+                          class="curvedText">
+                    placeholder image
+                </textPath>
+            </text>
+        </svg>
+    </div>
+
+    <span class="material-icons" id="closeIcon">close</span>
+</div>
+    </div>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    padding-bottom: 100px;
+}
+
+.container {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+}
+
+#userInfoForm div {
+    margin-bottom: 15px;
+}
+
+#userInfoForm label {
+    display: inline-block;
+    width: 120px;
+}
+
+#userInfoForm input {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#userInfoForm button {
+    padding: 10px 15px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#userInfoForm button:hover {
+    background-color: #0056b3;
+}
+
+#errorMessages {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#outputDisplay {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e6f7ff;
+    border: 1px solid #b3e0ff;
+    border-radius: 5px;
+    font-size: 1.5em;
+    font-family: 'Georgia', serif;
+    line-height: 1.8;
+}
+
+#clock {
+    position: fixed;
+    bottom: 10px;
+    right: 15px;
+    font-size: 2.5em; 
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    opacity: 0.7;
+    background-color: #000;
+    color: #0f0;
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 1000;
+}
+
+#clickableImage {
+    cursor: pointer;
+    border: 3px solid #007BFF;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+#clickableImage:hover {
+    transform: scale(1.05);
+}
+
+#imageModal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
+}
+
+#modalContent {
+    position: relative;
+    width: 300px; 
+}
+
+#svgContainer {
+    width: 100%;
+    height: auto;
+}
+
+.curvedText {
+    font-size: 40px;
+    font-weight: bold;
+    fill: white;
+    text-shadow: 2px 2px 6px black;
+}
+
+#closeIcon {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    color: white;
+    font-size: 36px;
+    cursor: pointer;
+    background: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    z-index: 10; 
+}
+
+#closeIcon:hover {
+    color: #ff0000;
+}
